@@ -1,6 +1,5 @@
 {
     "Types": [
-        "ALL",
         "Capital",
         "City",
         "Hill",
@@ -821,16 +820,6 @@
             "Radius": 4.0
         },
         {
-            "Type": "Village",
-            "Name": "Nasdar-Beton factory",
-            "Position": [
-                9706.1728515625,
-                0.0,
-                6563.2705078125
-            ],
-            "Radius": 4.0
-        },
-        {
             "Type": "Local",
             "Name": "Nasdar-Beton quarry",
             "Position": [
@@ -1162,106 +1151,6 @@
         },
         {
             "Type": "Marine",
-            "Name": "Sefid Darya",
-            "Position": [
-                10327.2998046875,
-                0.0,
-                4838.1318359375
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
-            "Name": "Sefid Darya",
-            "Position": [
-                10327.2998046875,
-                0.0,
-                4838.1318359375
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
-            "Name": "Sefid Darya",
-            "Position": [
-                10327.2998046875,
-                0.0,
-                4838.1318359375
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
-            "Name": "Sefid Darya",
-            "Position": [
-                10327.2998046875,
-                0.0,
-                4838.1318359375
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
-            "Name": "Sefid Darya",
-            "Position": [
-                10327.2998046875,
-                0.0,
-                4838.1318359375
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
-            "Name": "Sefid Darya",
-            "Position": [
-                10327.2998046875,
-                0.0,
-                4838.1318359375
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
-            "Name": "Sefid Darya",
-            "Position": [
-                10327.2998046875,
-                0.0,
-                4838.1318359375
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
-            "Name": "Sefid Darya",
-            "Position": [
-                10327.2998046875,
-                0.0,
-                4838.1318359375
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
-            "Name": "Sefid Darya",
-            "Position": [
-                10327.2998046875,
-                0.0,
-                4838.1318359375
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
-            "Name": "Sefid Darya",
-            "Position": [
-                10327.2998046875,
-                0.0,
-                4838.1318359375
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
             "Name": "Sefid-Darya",
             "Position": [
                 7570.744140625,
@@ -1307,86 +1196,6 @@
                 7040.427734375,
                 0.0,
                 12020.767578125
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
-            "Name": "Siyah Darya",
-            "Position": [
-                7137.9375,
-                0.0,
-                5429.1552734375
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
-            "Name": "Siyah Darya",
-            "Position": [
-                7137.9375,
-                0.0,
-                5429.1552734375
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
-            "Name": "Siyah Darya",
-            "Position": [
-                7137.9375,
-                0.0,
-                5429.1552734375
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
-            "Name": "Siyah Darya",
-            "Position": [
-                7137.9375,
-                0.0,
-                5429.1552734375
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
-            "Name": "Siyah Darya",
-            "Position": [
-                7137.9375,
-                0.0,
-                5429.1552734375
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
-            "Name": "Siyah Darya",
-            "Position": [
-                7137.9375,
-                0.0,
-                5429.1552734375
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
-            "Name": "Siyah Darya",
-            "Position": [
-                7137.9375,
-                0.0,
-                5429.1552734375
-            ],
-            "Radius": 4.0
-        },
-        {
-            "Type": "Marine",
-            "Name": "Siyah Darya",
-            "Position": [
-                7137.9375,
-                0.0,
-                5429.1552734375
             ],
             "Radius": 4.0
         },
