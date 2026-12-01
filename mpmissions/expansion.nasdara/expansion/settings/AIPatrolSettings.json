@@ -2255,6 +2255,60 @@
                     13083.109375
                 ]
             ]
+        },
+        {
+            "Name": "Military Base Gevar Roamer",
+            "Persist": 1,
+            "Faction": "West",
+            "Formation": "",
+            "FormationScale": 1.5,
+            "FormationLooseness": 0.0,
+            "Loadout": "GevarRoamingLoadout",
+            "Units": [],
+            "NumberOfAI": 1,
+            "NumberOfAIMax": 0,
+            "Behaviour": "ROAMING",
+            "LootingBehaviour": "ALL",
+            "Speed": "JOG",
+            "UnderThreatSpeed": "JOG",
+            "DefaultStance": "STANDING",
+            "DefaultLookAngle": 0.0,
+            "CanBeLooted": 1,
+            "LootDropOnDeath": "GevarRoamer.json",
+            "UnlimitedReload": 6,
+            "SniperProneDistanceThreshold": 0.0,
+            "AccuracyMin": -1.0,
+            "AccuracyMax": -1.0,
+            "ThreatDistanceLimit": -1.0,
+            "NoiseInvestigationDistanceLimit": 1500.0,
+            "MaxFlankingDistance": -1.0,
+            "EnableFlankingOutsideCombat": -1,
+            "DamageMultiplier": -1.0,
+            "DamageReceivedMultiplier": -1.0,
+            "HeadshotResistance": 0.0,
+            "ShoryukenChance": 0.0,
+            "ShoryukenDamageMultiplier": 0.0,
+            "CanSpawnInContaminatedArea": 0,
+            "CanBeTriggeredByAI": 0,
+            "MinDistRadius": -1.0,
+            "MaxDistRadius": -1.0,
+            "DespawnRadius": -1.0,
+            "MinSpreadRadius": 0.0,
+            "MaxSpreadRadius": 0.0,
+            "Chance": 1.0,
+            "DespawnTime": -1.0,
+            "RespawnTime": 120.0,
+            "LoadBalancingCategory": "Survivor",
+            "ObjectClassName": "",
+            "WaypointInterpolation": "",
+            "UseRandomWaypointAsStartPoint": 0,
+            "Waypoints": [
+                [
+                    3832.0,
+                    280.08,
+                    5010.0
+                ]
+            ]
         }
     ]
 }
